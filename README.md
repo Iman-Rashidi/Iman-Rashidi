@@ -31,3 +31,7 @@ Iman Rashidi is a graduate engineer (Dipl.-Ing.), independent researcher and tec
 - GitHub: [Iman-Rashidi](https://github.com/Iman-Rashidi)
 
 **Keywords:** Iman Rashidi, Dipl.-Ing., HSE, Security, Quality Control, QC, Project Management, Welding Quality, Shift Handover, Technical Author, Independent Researcher, Essen, NRW, Germany
+
+## Learning Tools / Lernwerkzeuge
+
+- 🎓 [IHK Test Fachkraft Security](https://iman-rashidi.github.io/fachkraft-lernen-einfach/?v=13) — German–Persian IHK exam learning app, five modules, theft film §§242–259 StGB
